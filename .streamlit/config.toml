@@ -1,0 +1,6 @@
+[theme]
+primaryColor="#FFFFFF"                 # white accents stay crisp on dark maroon
+backgroundColor="#4A0000"             # deeper, darker maroon (premium look)
+secondaryBackgroundColor="#1E1E1E"    # charcoal panels for clean contrast
+textColor="#F2F2F2"                    # soft white text
+font="Inter"                           # modern, athletic, super readable
