@@ -1,0 +1,421 @@
+{
+ "zone": {
+  "width_in": 19.92,
+  "bottom_ft": 1.5,
+  "top_ft": 3.5
+ },
+ "zone_check": {
+  "all": {
+   "n": 105,
+   "matched": 89
+  },
+  "not_close": {
+   "n": 58,
+   "matched": 58
+  },
+  "close": {
+   "n": 47,
+   "matched": 31
+  },
+  "close_cutoff_in": 1.25,
+  "by_distance": {
+   "1.0": {
+    "n": 69,
+    "matched": 66
+   },
+   "1.25": {
+    "n": 58,
+    "matched": 58
+   },
+   "1.5": {
+    "n": 56,
+    "matched": 56
+   },
+   "2.0": {
+    "n": 44,
+    "matched": 44
+   }
+  },
+  "farthest_mismatch_in": 1.1831,
+  "mismatches": {
+   "Side to side, ruled strike": 7,
+   "Up and down, ruled ball": 9
+  }
+ },
+ "zone_compare": {
+  "App main zone (used here)": {
+   "matched": 89,
+   "n": 105
+  },
+  "App Challenges tab (19 in)": {
+   "matched": 86,
+   "n": 105
+  },
+  "Old dashboard zone (19 in, 0.15 ft margin top and bottom)": {
+   "matched": 75,
+   "n": 105
+  },
+  "App Umpire Scorecard (0.15 ft margin all around)": {
+   "matched": 71,
+   "n": 105
+  }
+ },
+ "data": {
+  "n": 8897,
+  "games": 59,
+  "spring": 7287,
+  "fall": 1610,
+  "acc": 0.8814,
+  "acc_spring": 0.8768,
+  "acc_fall": 0.9025,
+  "p_spring_vs_fall": 0.0134
+ },
+ "ump_edges": {
+  "Inside": {
+   "ump": 11.6073,
+   "rule": 9.96,
+   "extra_in": 1.6473,
+   "ci": [
+    1.2869,
+    2.0121
+   ],
+   "n": 1389
+  },
+  "Outside": {
+   "ump": 13.0567,
+   "rule": 9.96,
+   "extra_in": 3.0967,
+   "ci": [
+    2.8256,
+    3.3655
+   ],
+   "n": 2651
+  },
+  "Top": {
+   "ump": 41.6141,
+   "rule": 42.0,
+   "extra_in": -0.3859,
+   "ci": [
+    -0.6854,
+    -0.0839
+   ],
+   "n": 1440
+  },
+  "Bottom": {
+   "ump": 18.554,
+   "rule": 18.0,
+   "extra_in": -0.554,
+   "ci": [
+    -0.9095,
+    -0.176
+   ],
+   "n": 1520
+  }
+ },
+ "close_calls": {
+  "n": 3471,
+  "by_edge": {
+   "Bottom": {
+    "n": 753,
+    "miss": [
+     0.2112,
+     0.1835,
+     0.2417
+    ],
+    "strike_on_ball": 50,
+    "ball_on_strike": 109
+   },
+   "Inside": {
+    "n": 748,
+    "miss": [
+     0.2674,
+     0.2369,
+     0.3002
+    ],
+    "strike_on_ball": 158,
+    "ball_on_strike": 42
+   },
+   "Outside": {
+    "n": 1267,
+    "miss": [
+     0.3299,
+     0.3046,
+     0.3563
+    ],
+    "strike_on_ball": 376,
+    "ball_on_strike": 42
+   },
+   "Top": {
+    "n": 703,
+    "miss": [
+     0.2048,
+     0.1766,
+     0.2362
+    ],
+    "strike_on_ball": 57,
+    "ball_on_strike": 87
+   }
+  },
+  "side": [
+   0.3067,
+   0.2869,
+   0.3272
+  ],
+  "updown": [
+   0.2081,
+   0.188,
+   0.2297
+  ],
+  "p_side_vs_updown": 0.0
+ },
+ "count_or": {
+  "0-2": {
+   "or_": 0.2765,
+   "lo": 0.1575,
+   "hi": 0.4852,
+   "p": 0.0,
+   "n": 110
+  },
+  "1-2": {
+   "or_": 0.3795,
+   "lo": 0.2207,
+   "hi": 0.6527,
+   "p": 0.0005,
+   "n": 171
+  },
+  "2-2": {
+   "or_": 0.3877,
+   "lo": 0.2453,
+   "hi": 0.6127,
+   "p": 0.0,
+   "n": 178
+  },
+  "0-1": {
+   "or_": 0.6842,
+   "lo": 0.5359,
+   "hi": 0.8734,
+   "p": 0.0023,
+   "n": 527
+  },
+  "1-1": {
+   "or_": 0.8241,
+   "lo": 0.6423,
+   "hi": 1.0573,
+   "p": 0.128,
+   "n": 413
+  },
+  "3-2": {
+   "or_": 0.8358,
+   "lo": 0.4817,
+   "hi": 1.4501,
+   "p": 0.5235,
+   "n": 130
+  },
+  "2-1": {
+   "or_": 0.78,
+   "lo": 0.523,
+   "hi": 1.1632,
+   "p": 0.2231,
+   "n": 242
+  },
+  "1-0": {
+   "or_": 1.057,
+   "lo": 0.8186,
+   "hi": 1.3649,
+   "p": 0.6706,
+   "n": 670
+  },
+  "3-1": {
+   "or_": 1.5559,
+   "lo": 1.0132,
+   "hi": 2.3894,
+   "p": 0.0434,
+   "n": 152
+  },
+  "2-0": {
+   "or_": 1.458,
+   "lo": 1.0497,
+   "hi": 2.0251,
+   "p": 0.0245,
+   "n": 297
+  },
+  "3-0": {
+   "or_": 1.8389,
+   "lo": 1.1646,
+   "hi": 2.9035,
+   "p": 0.009,
+   "n": 160
+  }
+ },
+ "count_or_n": {
+  "n": 4835,
+  "games": 59
+ },
+ "strike_call_wrong": {
+  "0-1 strikes": [
+   0.2549,
+   0.2388,
+   0.2717
+  ],
+  "2 strikes": [
+   0.347,
+   0.2871,
+   0.4122
+  ]
+ },
+ "challenge_groups": {
+  "All challenges": {
+   "n": 105,
+   "won": 61,
+   "rate": [
+    0.581,
+    0.4854,
+    0.6708
+   ]
+  },
+  "Hitters": {
+   "n": 83,
+   "won": 56,
+   "rate": [
+    0.6747,
+    0.5681,
+    0.7658
+   ]
+  },
+  "Catchers": {
+   "n": 22,
+   "won": 5,
+   "rate": [
+    0.2273,
+    0.1012,
+    0.4344
+   ]
+  },
+  "Hitters, 0 or 1 strike": {
+   "n": 71,
+   "won": 51,
+   "rate": [
+    0.7183,
+    0.6046,
+    0.8096
+   ]
+  },
+  "Hitters, 2 strikes": {
+   "n": 12,
+   "won": 5,
+   "rate": [
+    0.4167,
+    0.1933,
+    0.6805
+   ]
+  },
+  "Hitters, up and down": {
+   "n": 33,
+   "won": 28,
+   "rate": [
+    0.8485,
+    0.6908,
+    0.9335
+   ]
+  },
+  "Hitters, side to side": {
+   "n": 50,
+   "won": 28,
+   "rate": [
+    0.56,
+    0.4231,
+    0.6884
+   ]
+  }
+ },
+ "sessions": 21,
+ "sessions_with_challenges": 15,
+ "fisher": {
+  "two_strike": 0.0507,
+  "direction": 0.0081,
+  "role": 0.0002
+ },
+ "two_strike_detail": {
+  "n": 12,
+  "side": 11,
+  "lost_were_strikes": 7,
+  "counts": {
+   "1-2": 4,
+   "3-2": 3,
+   "2-2": 3,
+   "0-2": 2
+  },
+  "zero_two": {
+   "n": 2,
+   "won": 1
+  },
+  "side_share_01": 0.5493
+ },
+ "two_strike_logit": {
+  "or_raw": 0.2801,
+  "p_raw": 0.0475,
+  "ci_raw": [
+   0.0796,
+   0.9863
+  ],
+  "or_adj": 0.4132,
+  "p_adj": 0.1859,
+  "ci_adj": [
+   0.1115,
+   1.5306
+  ]
+ },
+ "margin": {
+  "0-1 strikes": 1.0504,
+  "2 strikes": 0.4841
+ },
+ "margin_side_lost_median": -0.5989,
+ "challenge_rates": {
+  "0-1 strikes": {
+   "called": 582,
+   "challenged": 71,
+   "rate": [
+    0.122,
+    0.0979,
+    0.1511
+   ],
+   "right_calls": 414,
+   "right_challenged": 25,
+   "right_rate": [
+    0.0604,
+    0.0412,
+    0.0876
+   ]
+  },
+  "2 strikes": {
+   "called": 36,
+   "challenged": 12,
+   "rate": [
+    0.3333,
+    0.2021,
+    0.4967
+   ],
+   "right_calls": 22,
+   "right_challenged": 4,
+   "right_rate": [
+    0.1818,
+    0.0731,
+    0.3852
+   ]
+  },
+  "p_rate": 0.0013,
+  "p_right": 0.05
+ },
+ "power": {
+  "p_01": 0.7183,
+  "p_2": 0.4167,
+  "share_two": 0.1446,
+  "now_n": 83,
+  "now_power": 0.4729,
+  "n_for_80": 174,
+  "sessions_for_80": 44.0241,
+  "extra_sessions": 23.0241,
+  "per_session": 3.9524,
+  "umpire_close_calls": 3471
+ }
+}

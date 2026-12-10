@@ -1,0 +1,6 @@
+pandas==3.0.3
+numpy==2.4.6
+statsmodels==0.14.6
+scipy==1.18.0
+matplotlib==3.11.0
+patsy==1.0.2
